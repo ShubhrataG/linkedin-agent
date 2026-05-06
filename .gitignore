@@ -1,0 +1,5 @@
+cookies.json
+screenshots/
+__pycache__/
+*.pyc
+.env
